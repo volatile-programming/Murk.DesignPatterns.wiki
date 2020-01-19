@@ -1,6 +1,6 @@
 # Murk.DesignPatterns
 
-Welcome to the wiki!. Here you will find quick instructions of usage.
+Welcome to the wiki!. Here is the list of topic in the wiki.
 
 #### Topics
 - Command
